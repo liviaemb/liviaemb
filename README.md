@@ -1,6 +1,6 @@
 ![Lívia Moura — Senior QA Engineer](assets/profile-banner.svg)
 
-[LinkedIn](https://www.linkedin.com/in/liviaemb/) · Recife, Brazil
+[LinkedIn](https://www.linkedin.com/in/liviaemb/)
 
 ## 01 / About me
 
