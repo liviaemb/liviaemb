@@ -40,7 +40,3 @@ I'm currently exploring AI-powered testing and building independent software pro
 ## 05 / Beyond the code
 
 Interested in artificial intelligence, digital health, travel, languages and building meaningful technology.
-
----
-
-*Quality is not a phase. It's a mindset.*
