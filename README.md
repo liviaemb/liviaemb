@@ -35,6 +35,7 @@ I'm currently exploring AI-powered testing and building independent software pro
 - Bachelor's degree in Nursing
 - ISTQB Certified Tester — Foundation Level (CTFL)
 - Microsoft Certified — AZ-900, AI-900, DP-900, PL-900
+- GitHub Copilot Certification
 
 ## 05 / Beyond the code
 
